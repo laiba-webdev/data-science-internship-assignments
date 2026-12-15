@@ -1,2 +1,2 @@
 # data-science-internship-assignments
-Python basics assignments for my Data Science internship.
+Python assignments for my Data Science internship.
